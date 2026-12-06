@@ -1,0 +1,13 @@
+{
+  "name": "smart-farm-management",
+  "private": true,
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "npm run build -w frontend",
+    "admin:create": "npm run admin:create -w backend"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.38.1"
+  }
+}
